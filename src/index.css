@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #18251d;
+  background: #f7fbf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 1040px;
+  margin: 0;
+}
+
+button,
+select,
+input {
+  font: inherit;
+}
+
+.meter {
+  background: linear-gradient(90deg, #16a34a var(--value), #e5eee7 var(--value));
+}
+
+.football-grain {
+  background:
+    radial-gradient(circle at 12% 15%, rgba(209, 154, 30, 0.14), transparent 24%),
+    radial-gradient(circle at 82% 10%, rgba(15, 118, 110, 0.13), transparent 26%),
+    linear-gradient(135deg, #f7fbf8 0%, #eef8f1 42%, #f9fbff 100%);
+}
+
+.match-strip {
+  background-image:
+    linear-gradient(90deg, rgba(255,255,255,0.12) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(255,255,255,0.3), rgba(255,255,255,0));
+  background-size: 72px 100%, 100% 100%;
+}
